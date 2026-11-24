@@ -74,7 +74,7 @@
     },
     "pause-dom-timers": {
       "suggested_key": {
-        "default": "Ctrl+Shift+3"
+        "default": "Ctrl+Shift+E"
       },
       "description": "Pause or resume page DOM timers"
     }

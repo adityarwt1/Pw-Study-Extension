@@ -12,6 +12,7 @@ import OpenAttachements from "./components/OpenAttachements";
 import MapTimeStamps from "./components/MapTimeStamps";
 import PageScrollControls from "./components/PageScrollControls";
 import PauseResumeTimers from "./components/PauseResumeTimers";
+import CopyComponent from "./components/CopyComponent";
 // import SlideImageCopier from "./components/SlieImageCopierV2";
 // import MultiplicationTables from "./components/MulitipleTable";
 
@@ -19,7 +20,7 @@ const MainPlayGround = () => {
   return (
     <div className="main-playground-grid">
       <DisableChat />
-      <OpenAttachements/>
+      <OpenAttachements />
       <OpenRecentLecture />
 
       <DarkThemScriptForPw />
@@ -108,7 +109,32 @@ const MainPlayGround = () => {
       <YouTubeBlocker />
       <PageScrollControls />
       <EnabledRightClick />
-      <MapTimeStamps/>
+      <MapTimeStamps />
+      <CopyComponent title="Generate Image prompt!" text={`Create a high-quality, exam-style mathematics solution sheet based on the given JEE question.
+
+**Design requirements:**
+- Pure white background (#FFFFFF).
+- All text, equations, symbols and diagrams in solid black (#000000).
+- Clean, professional textbook-style mathematical typography.
+- High-resolution, sharp and readable text.
+- Portrait A4 page layout.
+- Proper spacing between steps.
+- Mathematical equations should be centered and beautifully formatted.
+- Use bold text for headings such as "Given", "Solution", and "Step 1".
+- Keep the layout neat, minimal and distraction-free.
+- No colours, no dark background, no shadows, no gradients, no decorations, no watermark.
+
+**Solution requirements:**
+1. First write the complete original question.
+2. Solve the question step by step.
+3. Do not skip any mathematical calculations or important intermediate steps.
+4. Explain which identity, formula or concept is being used.
+5. Keep the explanation clear and suitable for a JEE aspirant.
+6. Highlight the final answer inside a simple black rectangular border.
+7. Ensure every mathematical expression is accurate and legible.
+8. Do not invent information or change the original question.
+
+**Important:** The final output must look like a professionally typeset mathematics solution page from a JEE preparation textbook, with a completely white background and black text only.`} />
       {/* <SlideImageCopier /> */}
       {/* <SlideImageCopier /> */}
     </div>
