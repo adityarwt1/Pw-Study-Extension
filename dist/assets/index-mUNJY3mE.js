@@ -115,7 +115,7 @@ Error generating stack: `+e.message+`
       <button type="button" aria-label="Scroll up" title="Scroll up">${e}</button>
       <button type="button" aria-label="Scroll down" title="Scroll down">${t}</button>
     </div>
-  `;let[o,s]=a.querySelectorAll(`button`),c=0,l=null,u=()=>{c&&window.cancelAnimationFrame(c),c=0,l=null},d=(e,t)=>n=>{if(n.button!==0||l)return;n.preventDefault();let r=Math.max(1,window.innerWidth*window.innerHeight),a=Array.from(document.querySelectorAll(`*`)).filter(e=>{if(i.contains(e)||e.clientHeight===0)return!1;let n=window.getComputedStyle(e),r=e.scrollHeight-e.clientHeight,a=e===document.scrollingElement||[`auto`,`scroll`,`overlay`,`hidden`].includes(n.overflowY),o=t>0?e.scrollTop<r-1:e.scrollTop>1;return a&&r>1&&o}).map(e=>{let t=e.getBoundingClientRect(),n=Math.max(0,Math.min(t.right,window.innerWidth)-Math.max(t.left,0))*Math.max(0,Math.min(t.bottom,window.innerHeight)-Math.max(t.top,0))/r,i=e.matches(`main, article, [role='main']`);return{element:e,score:(e.scrollHeight-e.clientHeight)*n*(i?2:1)}}).filter(({score:e})=>e>0).sort((e,t)=>t.score-e.score)[0]?.element??document.scrollingElement;if(!a)return;l=e,e.setPointerCapture(n.pointerId);let o=performance.now(),s=o,d=n=>{if(l!==e)return;let r=(n-o)/1e3,i=Math.min((n-s)/1e3,.05);s=n;let f=Math.min(1800,220+r*700),p=a.scrollTop,m=a.scrollHeight-a.clientHeight,h=Math.max(0,Math.min(m,p+t*f*i));h===p?u():(a.scrollTop=h,c=window.requestAnimationFrame(d))};c=window.requestAnimationFrame(d)};o.addEventListener(`pointerdown`,d(o,-1)),s.addEventListener(`pointerdown`,d(s,1));for(let e of[o,s])e.addEventListener(`pointerup`,u),e.addEventListener(`pointercancel`,u),e.addEventListener(`lostpointercapture`,u);window.addEventListener(`blur`,u),i.addEventListener(`pw-scroll-stop`,u),document.documentElement.appendChild(i)},Ee=()=>(0,w.jsx)(`button`,{onClick:async()=>{try{let e=await x();if(e?.id===void 0)throw Error(`No active browser tab found.`);await chrome.scripting.executeScript({target:{tabId:e.id},func:Te,args:[(0,Ce.renderToStaticMarkup)((0,w.jsx)(W,{"aria-hidden":`true`})),(0,Ce.renderToStaticMarkup)((0,w.jsx)(we,{"aria-hidden":`true`}))]})}catch(e){console.error(`Failed to toggle page scroll controls:`,e)}},title:`Toggle page scroll buttons`,children:`Scroll Page`}),De=async e=>{let[t]=await chrome.scripting.executeScript({target:{tabId:e},world:`MAIN`,func:()=>window.__pwStudyIntervalController?.isPaused()});return t?.result},Oe=()=>{let[e,t]=(0,_.useState)(null),[n,r]=(0,_.useState)(!1),[i,a]=(0,_.useState)(``);(0,_.useEffect)(()=>{let e=!1;return(async()=>{try{let n=await x();if(typeof n?.id!=`number`)return;let r=await De(n.id);if(e)return;typeof r==`boolean`?t(r):a(`Reload the page to start timer control.`)}catch(t){console.error(`Failed to read page timer state:`,t),e||a(`Timer control unavailable on this page.`)}})(),()=>{e=!0}},[]);let o=async()=>{r(!0),a(``);try{let e=await x();if(typeof e?.id!=`number`)throw Error(`No active browser tab found.`);let[n]=await chrome.scripting.executeScript({target:{tabId:e.id},world:`MAIN`,func:()=>window.__pwStudyIntervalController?.toggle()});if(typeof n?.result!=`boolean`)throw Error(`Reload this page, then try pausing its timers again.`);t(n.result)}catch(e){console.error(`Failed to toggle page timers:`,e),a(e instanceof Error?e.message:`Failed to toggle page timers.`)}finally{r(!1)}},s=i?i.includes(`Reload`)?`Reload Page + Retry`:`Timers Unavailable`:e===!0?`Resume DOM Timers`:e===!1?`Pause DOM Timers`:`Checking DOM Timers...`;return(0,w.jsx)(`button`,{type:`button`,onClick:o,disabled:n,title:i||`Pause or resume the page's setInterval timers`,"aria-label":i||s,children:n?`Working...`:s})},ke=e=>{let t=(0,b.c)(8),{title:n,text:r}=e,[i,a]=(0,_.useState)(),[o,s]=(0,_.useState)(!1),c;t[0]===r?c=t[1]:(c=async()=>{try{a(``),await navigator.clipboard.writeText(r),s(!0)}catch{a(`Unable to copy!`)}},t[0]=r,t[1]=c);let l=c,u;t[2]===Symbol.for(`react.memo_cache_sentinel`)?(u=()=>{setTimeout(()=>{s(!1)},1e3)},t[2]=u):u=t[2];let d;t[3]===o?d=t[4]:(d=[o],t[3]=o,t[4]=d),(0,_.useEffect)(u,d);let f=i||(o?`Copied!`:n),p;return t[5]!==l||t[6]!==f?(p=(0,w.jsx)(`button`,{onClick:l,children:f}),t[5]=l,t[6]=f,t[7]=p):p=t[7],p};(0,v.createRoot)(document.getElementById(`root`)).render((0,w.jsx)(_.StrictMode,{children:(0,w.jsx)(()=>{let e=(0,b.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,w.jsxs)(`div`,{className:`main-playground-grid`,children:[(0,w.jsx)(T,{}),(0,w.jsx)(se,{}),(0,w.jsx)(M,{}),(0,w.jsx)(te,{}),(0,w.jsx)(D,{}),(0,w.jsx)(F,{}),(0,w.jsx)(A,{name:`Lakshya 2027`,id:`6779345c20fa0756e4a7fd08`}),(0,w.jsx)(A,{name:`MANZIL 2024`,id:`654b31fd3d24f600180fe031`}),(0,w.jsx)(A,{name:`Lakshya 2026`,id:`65dc6fbabb55350018d555b7`}),(0,w.jsx)(A,{name:`Arjuna 2026`,id:`676e4dee1ec923bc192f38c9`}),(0,w.jsx)(A,{name:`JEE One Shot Revision`,id:`64e4c8338149b2001892a969`}),(0,w.jsx)(P,{name:`Lakshya 2026 Test`,url:`https://www.pw.live/study-v2/batches/65dc6fbabb55350018d555b7/batch-overview?isNewPpjFlow=true&pageName=ALL_TESTS#Tests_6`}),(0,w.jsx)(P,{name:`Lakshya 360`,url:`https://www.pw.live/study-v2/batches/6a86ce9141c8c3630248cf70/batch-overview?`}),(0,w.jsx)(P,{name:`Manzil 2026 Physics`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=6899cf046c4844a03edc43f5&vType=OTT&type=vmeo&childId=6932785d4f137fb50d3ab547&playlistId=691d653a8758bdda113b4c10&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Chemistry`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=6899cf046c4844a03edc43f5&vType=OTT&type=vmo&childId=693feb092a7bf8cd0c926986&playlistId=69275e714f137fb50d33a5e2&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Math`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691e02648758bdda113bec7e&childId=691c13f68758bdda113a2747&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Physics C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=6918c7612f10515bf13051cc&childId=6915d45f2f10515bf12e665d&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Chemistry C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691a1de22f10515bf132264a&childId=6915d4682f10515bf12e6660&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Math C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691b6d678758bdda1139a90b&childId=6915d46d2f10515bf12e6663&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Exam Goal`,url:`https://room.examgoal.com/`}),(0,w.jsx)(P,{name:`Manjil 2025`,url:`https://www.pw.live/study-v2/batches/671f5ea96059088394262c30/batch-overview`}),(0,w.jsx)(P,{name:`PW Mentorship`,url:`https://www.pw.live/study-v2/mentorship/chat/6779345c20fa0756e4a7fd08`}),(0,w.jsx)(I,{}),(0,w.jsx)(Oe,{}),(0,w.jsx)(ae,{}),(0,w.jsx)(Ee,{}),(0,w.jsx)(L,{}),(0,w.jsx)(le,{}),(0,w.jsx)(ke,{title:`Generate Image prompt!`,text:`Create a high-quality, exam-style mathematics solution sheet based on the given JEE question.
+  `;let[o,s]=a.querySelectorAll(`button`),c=0,l=null,u=()=>{c&&window.cancelAnimationFrame(c),c=0,l=null},d=(e,t)=>n=>{if(n.button!==0||l)return;n.preventDefault();let r=Math.max(1,window.innerWidth*window.innerHeight),a=Array.from(document.querySelectorAll(`*`)).filter(e=>{if(i.contains(e)||e.clientHeight===0)return!1;let n=window.getComputedStyle(e),r=e.scrollHeight-e.clientHeight,a=e===document.scrollingElement||[`auto`,`scroll`,`overlay`,`hidden`].includes(n.overflowY),o=t>0?e.scrollTop<r-1:e.scrollTop>1;return a&&r>1&&o}).map(e=>{let t=e.getBoundingClientRect(),n=Math.max(0,Math.min(t.right,window.innerWidth)-Math.max(t.left,0))*Math.max(0,Math.min(t.bottom,window.innerHeight)-Math.max(t.top,0))/r,i=e.matches(`main, article, [role='main']`);return{element:e,score:(e.scrollHeight-e.clientHeight)*n*(i?2:1)}}).filter(({score:e})=>e>0).sort((e,t)=>t.score-e.score)[0]?.element??document.scrollingElement;if(!a)return;l=e,e.setPointerCapture(n.pointerId);let o=performance.now(),s=o,d=n=>{if(l!==e)return;let r=(n-o)/1e3,i=Math.min((n-s)/1e3,.05);s=n;let f=Math.min(1800,220+r*700),p=a.scrollTop,m=a.scrollHeight-a.clientHeight,h=Math.max(0,Math.min(m,p+t*f*i));h===p?u():(a.scrollTop=h,c=window.requestAnimationFrame(d))};c=window.requestAnimationFrame(d)};o.addEventListener(`pointerdown`,d(o,-1)),s.addEventListener(`pointerdown`,d(s,1));for(let e of[o,s])e.addEventListener(`pointerup`,u),e.addEventListener(`pointercancel`,u),e.addEventListener(`lostpointercapture`,u);window.addEventListener(`blur`,u),i.addEventListener(`pw-scroll-stop`,u),document.documentElement.appendChild(i)},Ee=()=>(0,w.jsx)(`button`,{onClick:async()=>{try{let e=await x();if(e?.id===void 0)throw Error(`No active browser tab found.`);await chrome.scripting.executeScript({target:{tabId:e.id},func:Te,args:[(0,Ce.renderToStaticMarkup)((0,w.jsx)(W,{"aria-hidden":`true`})),(0,Ce.renderToStaticMarkup)((0,w.jsx)(we,{"aria-hidden":`true`}))]})}catch(e){console.error(`Failed to toggle page scroll controls:`,e)}},title:`Toggle page scroll buttons`,children:`Scroll Page`}),De=async e=>{let[t]=await chrome.scripting.executeScript({target:{tabId:e},world:`MAIN`,func:()=>window.__pwStudyIntervalController?.isPaused()});return t?.result},Oe=()=>{let[e,t]=(0,_.useState)(null),[n,r]=(0,_.useState)(!1),[i,a]=(0,_.useState)(``);(0,_.useEffect)(()=>{let e=!1;return(async()=>{try{let n=await x();if(typeof n?.id!=`number`)return;let r=await De(n.id);if(e)return;typeof r==`boolean`?t(r):a(`Reload the page to start timer control.`)}catch(t){console.error(`Failed to read page timer state:`,t),e||a(`Timer control unavailable on this page.`)}})(),()=>{e=!0}},[]);let o=async()=>{r(!0),a(``);try{let e=await x();if(typeof e?.id!=`number`)throw Error(`No active browser tab found.`);let[n]=await chrome.scripting.executeScript({target:{tabId:e.id},world:`MAIN`,func:()=>window.__pwStudyIntervalController?.toggle()});if(typeof n?.result!=`boolean`)throw Error(`Reload this page, then try pausing its timers again.`);t(n.result)}catch(e){console.error(`Failed to toggle page timers:`,e),a(e instanceof Error?e.message:`Failed to toggle page timers.`)}finally{r(!1)}},s=i?i.includes(`Reload`)?`Reload Page + Retry`:`Timers Unavailable`:e===!0?`Resume DOM Timers`:e===!1?`Pause DOM Timers`:`Checking DOM Timers...`;return(0,w.jsx)(`button`,{type:`button`,onClick:o,disabled:n,title:i||`Pause or resume the page's setInterval timers`,"aria-label":i||s,children:n?`Working...`:s})},ke=e=>{let t=(0,b.c)(9),{title:n,text:r}=e,[i,a]=(0,_.useState)(),[o,s]=(0,_.useState)(!1),c;t[0]===r?c=t[1]:(c=async()=>{try{a(``),await navigator.clipboard.writeText(r),s(!0)}catch{a(`Unable to copy!`)}},t[0]=r,t[1]=c);let l=c,u;t[2]===Symbol.for(`react.memo_cache_sentinel`)?(u=()=>{setTimeout(()=>{s(!1)},1e3)},t[2]=u):u=t[2];let d;t[3]===o?d=t[4]:(d=[o],t[3]=o,t[4]=d),(0,_.useEffect)(u,d);let f=i||(o?`Copied!`:n),p;return t[5]!==l||t[6]!==f||t[7]!==n?(p=(0,w.jsx)(`button`,{title:n,onClick:l,children:f}),t[5]=l,t[6]=f,t[7]=n,t[8]=p):p=t[8],p},Ae={v1ImageGenerationForTheQuestion:`Create a high-quality, exam-style mathematics solution sheet based on the given JEE question.
 
 **Design requirements:**
 - Pure white background (#FFFFFF).
@@ -139,4 +139,218 @@ Error generating stack: `+e.message+`
 7. Ensure every mathematical expression is accurate and legible.
 8. Do not invent information or change the original question.
 
-**Important:** The final output must look like a professionally typeset mathematics solution page from a JEE preparation textbook, with a completely white background and black text only.`})]}),e[0]=t):t=e[0],t},{})}));
+**Important:** The final output must look like a professionally typeset mathematics solution page from a JEE preparation textbook, with a completely white background and black text only.`,v2ImageGenerationForTheQuestion:`Flat front-facing portrait A4 textbook solution page on a pure white background (#FFFFFF) with solid black (#000000) text, equations, symbols, and diagrams only. Clean, professional textbook-style mathematical typography, high-resolution, sharp and readable text, proper spacing between steps, centered and beautifully formatted mathematical equations, neat, minimal, and distraction-free layout with no colours, no dark background, no shadows, no gradients, no decorations, and no watermark.
+
+Include a clean black-and-white technical diagram illustrating the problem setup and key quantities, followed by bold headings such as "Question:", "Given:", "Solution:", "Step 1:", "Step 2:", "Step 3:", "Step 4:", and a boxed final answer inside a simple black rectangular border.
+
+Follow these solution requirements strictly:
+1. First write the complete original question without changing it or inventing information.
+2. Solve the question step by step.
+3. Do not skip any mathematical calculations or important intermediate steps.
+4. Explain which identity, formula, or concept is being used.
+5. Keep the explanation clear and suitable for a JEE aspirant.
+6. Highlight the final answer inside a simple black rectangular border.
+7. Ensure every mathematical expression is accurate and legible.
+8. Do not invent information or change the original question.
+
+[Insert the specific problem details, given values, and step-by-step math for the current screenshot here.]`,v3ImageGenerationForTheQuestion:`Create a professional, high-resolution, portrait A4 textbook-style solution page based STRICTLY on the attached JEE question screenshot.
+
+1. DESIGN AND APPEARANCE
+
+Portrait A4 page, 210 × 297 mm proportions.
+
+Pure white background (#FFFFFF).
+
+Solid black text, equations, diagrams and borders (#000000).
+
+Clean, professional JEE textbook aesthetic.
+
+Sharp, highly legible mathematical typography.
+
+Consistent margins, alignment and spacing.
+
+Use bold headings and neatly numbered solution steps.
+
+Center important mathematical equations.
+
+Use simple black rectangular borders for the final answer.
+
+No colours, dark backgrounds, gradients, shadows, decorative elements, watermarks or unnecessary graphics.
+
+2. QUESTION ACCURACY — HIGHEST PRIORITY
+
+Read the attached screenshot carefully.
+
+Reproduce the complete original question EXACTLY as displayed.
+
+Preserve every word, numerical value, mathematical symbol, unit and condition.
+
+Include all original answer options for MCQs.
+
+Never invent missing information.
+
+Never silently modify or reinterpret the question.
+
+If a required diagram, value, condition or symbol is unclear or missing, do not guess. Explicitly identify the missing information.
+
+Independently verify the mathematical answer before generating the final page.
+
+3. REQUIRED PAGE STRUCTURE
+
+Organize the solution using the following headings:
+
+TITLE: Relevant Physics chapter and concept.
+
+Question:
+Write the complete original question and options.
+
+Given:
+List all given quantities, values, units and conditions.
+
+Required:
+Clearly state what needs to be calculated or established.
+
+Diagram:
+Include a scientifically accurate, clean black-and-white technical diagram relevant to the actual problem.
+
+Examples:
+
+Thermodynamics: piston-cylinder, gas vessel, heat transfer or P–V diagram.
+
+Mechanics: free-body diagram, inclined plane or motion diagram.
+
+Electrostatics: charge configuration and electric field.
+
+Current electricity: circuit diagram.
+
+Optics: ray diagram.
+
+Waves: wave propagation diagram.
+
+The diagram must accurately represent the original question. Never introduce unsupported physical conditions.
+
+Solution:
+
+Provide a complete mathematical derivation.
+
+Use numbered sections:
+
+Step 1: Identify the governing concept or physical principle.
+
+Step 2: Write the relevant formula or identity.
+
+Step 3: Substitute the given values.
+
+Step 4: Perform all intermediate calculations.
+
+Step 5: Calculate and verify the final result.
+
+Add more steps whenever necessary.
+
+4. MATHEMATICAL EXPLANATION REQUIREMENTS
+
+Never skip important mathematical calculations.
+
+Explain why each formula is applicable.
+
+Define symbols before using them.
+
+Show unit conversions explicitly.
+
+Maintain dimensional consistency.
+
+Explain relevant physical principles.
+
+Clearly distinguish between work done by the gas and work done on the gas.
+
+Clearly distinguish heat absorbed and heat released.
+
+Use correct thermodynamic sign conventions.
+
+For P–V diagrams, calculate signed work using the correct path direction.
+
+For cyclic processes, explain the relationship between enclosed area and net work.
+
+For ideal gases, use the appropriate degrees of freedom and heat capacities.
+
+Verify all numerical arithmetic independently.
+
+5. JEE-LEVEL CONCEPTUAL CLARITY
+
+Include short conceptual explanations wherever they improve understanding.
+
+Highlight:
+
+Important identities.
+
+Relevant physical laws.
+
+Common JEE examination traps.
+
+Sign conventions.
+
+Useful shortcuts, if mathematically justified.
+
+Do not add irrelevant theory or unnecessarily lengthy explanations.
+
+6. FINAL ANSWER SECTION
+
+At the bottom of the page, include:
+
+Conclusion:
+
+State the final result clearly, with appropriate units.
+
+Then place the final answer inside a prominent, simple black rectangular border.
+
+For MCQs, include both the correct option and its value.
+
+For numerical questions, clearly distinguish the calculated physical quantity from the numerical value requested in the answer field.
+
+7. TECHNICAL QUALITY CONTROL
+
+Before producing the image, verify:
+
+Original question reproduced accurately.
+
+All answer options reproduced accurately.
+
+Diagram physically and mathematically correct.
+
+Every equation mathematically valid.
+
+All intermediate calculations included.
+
+Correct units and conversions.
+
+Correct sign conventions.
+
+Final answer independently verified.
+
+No contradictory statements.
+
+No invented information.
+
+No cropped text or equations.
+
+No overlapping content.
+
+No spelling or mathematical notation errors.
+
+8. FINAL OUTPUT
+
+Generate ONE complete portrait A4 textbook-style solution image.
+
+The page must be suitable for:
+
+JEE Main preparation.
+
+Physics revision notes.
+
+Printing on A4 paper.
+
+Long-term academic reference.
+
+Prioritize mathematical accuracy, source fidelity, legibility and professional textbook formatting over decorative appearance.
+
+MOST IMPORTANT RULE: Correct physics and mathematical accuracy always take priority over visual design. Never sacrifice correctness to make the page look complete.`};(0,v.createRoot)(document.getElementById(`root`)).render((0,w.jsx)(_.StrictMode,{children:(0,w.jsx)(()=>{let e=(0,b.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,w.jsxs)(`div`,{className:`main-playground-grid`,children:[(0,w.jsx)(T,{}),(0,w.jsx)(se,{}),(0,w.jsx)(M,{}),(0,w.jsx)(te,{}),(0,w.jsx)(D,{}),(0,w.jsx)(F,{}),(0,w.jsx)(A,{name:`Lakshya 2027`,id:`6779345c20fa0756e4a7fd08`}),(0,w.jsx)(A,{name:`MANZIL 2024`,id:`654b31fd3d24f600180fe031`}),(0,w.jsx)(A,{name:`Lakshya 2026`,id:`65dc6fbabb55350018d555b7`}),(0,w.jsx)(A,{name:`Arjuna 2026`,id:`676e4dee1ec923bc192f38c9`}),(0,w.jsx)(A,{name:`JEE One Shot Revision`,id:`64e4c8338149b2001892a969`}),(0,w.jsx)(P,{name:`Lakshya 2026 Test`,url:`https://www.pw.live/study-v2/batches/65dc6fbabb55350018d555b7/batch-overview?isNewPpjFlow=true&pageName=ALL_TESTS#Tests_6`}),(0,w.jsx)(P,{name:`Lakshya 360`,url:`https://www.pw.live/study-v2/batches/6a86ce9141c8c3630248cf70/batch-overview?`}),(0,w.jsx)(P,{name:`Manzil 2026 Physics`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=6899cf046c4844a03edc43f5&vType=OTT&type=vmeo&childId=6932785d4f137fb50d3ab547&playlistId=691d653a8758bdda113b4c10&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Chemistry`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=6899cf046c4844a03edc43f5&vType=OTT&type=vmo&childId=693feb092a7bf8cd0c926986&playlistId=69275e714f137fb50d33a5e2&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Math`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691e02648758bdda113bec7e&childId=691c13f68758bdda113a2747&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Physics C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=6918c7612f10515bf13051cc&childId=6915d45f2f10515bf12e665d&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Chemistry C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691a1de22f10515bf132264a&childId=6915d4682f10515bf12e6660&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Manzil 2026 Math C11`,url:`https://www.pw.live/watch/?categoryId=68d4e946703add795fe1d8e3&widgetId=693ab6d6b080f598087ce251&vType=OTT&type=vmeo&playlistId=691b6d678758bdda1139a90b&childId=6915d46d2f10515bf12e6663&default_enabled_feature=PLAYLIST`}),(0,w.jsx)(P,{name:`Exam Goal`,url:`https://room.examgoal.com/`}),(0,w.jsx)(P,{name:`Manjil 2025`,url:`https://www.pw.live/study-v2/batches/671f5ea96059088394262c30/batch-overview`}),(0,w.jsx)(P,{name:`PW Mentorship`,url:`https://www.pw.live/study-v2/mentorship/chat/6779345c20fa0756e4a7fd08`}),(0,w.jsx)(I,{}),(0,w.jsx)(Oe,{}),(0,w.jsx)(ae,{}),(0,w.jsx)(Ee,{}),(0,w.jsx)(L,{}),(0,w.jsx)(le,{}),(0,w.jsx)(ke,{title:`Generate Question Image prompts 2!`,text:Ae.v2ImageGenerationForTheQuestion})]}),e[0]=t):t=e[0],t},{})}));

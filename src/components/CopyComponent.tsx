@@ -23,7 +23,7 @@ const CopyComponent = ({title, text}:{title:string,text:string})=>{
         handleResetCopied()
     },[isCopied])
     return (
-        <button onClick={handleCopy}>{error? error: isCopied ? "Copied!": title}</button>
+        <button title={title} onClick={handleCopy}>{error? error: isCopied ? "Copied!": title}</button>
     )
 }
 
