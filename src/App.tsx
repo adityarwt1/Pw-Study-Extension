@@ -111,7 +111,7 @@ const MainPlayGround = () => {
       <PageScrollControls />
       <EnabledRightClick />
       <MapTimeStamps />
-      <CopyComponent title="Generate Question Image prompts 2!" text={imageGenerateprompt.v2ImageGenerationForTheQuestion} />
+      <CopyComponent title="v2 Question Image!" text={imageGenerateprompt.v2ImageGenerationForTheQuestion} />
       {/* <CopyComponent title="Generate Image prompt!" text={imageGenerateprompt.v1ImageGenerationForTheQuestion} /> */}
       {/* <CopyComponent title={`V3 Image generation `} text={imageGenerateprompt.v3ImageGenerationForTheQuestion} /> */}
       {/* <SlideImageCopier /> */}
