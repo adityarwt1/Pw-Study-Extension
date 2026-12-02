@@ -21,11 +21,7 @@ import { studyInstructions } from "./utils/copyComponent/studyInstruction";
 const MainPlayGround = () => {
   return (
     <div className="main-playground-grid">
-      {/* <DisableChat /> */}
-      {/* <OpenAttachements /> */}
-      {/* <OpenRecentLecture /> */}
-      {/* <HideStamps /> */}
-      {/* <DownLoadAttachement /> */}
+
       <DarkThemScriptForPw />
       <OpenBatch
         name="Lakshya 2027"
@@ -112,6 +108,11 @@ const MainPlayGround = () => {
       {/* <CopyComponent title={`V3 Image generation `} text={imageGenerateprompt.v3ImageGenerationForTheQuestion} /> */}
       {/* <SlideImageCopier /> */}
       {/* <SlideImageCopier /> */}
+      {/* <DisableChat /> */}
+      {/* <OpenAttachements /> */}
+      {/* <OpenRecentLecture /> */}
+      {/* <HideStamps /> */}
+      {/* <DownLoadAttachement /> */}
     </div>
   );
 };
