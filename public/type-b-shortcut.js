@@ -1,7 +1,15 @@
 document.addEventListener(
   'keydown',
   (event) => {
-    if (event.key !== 'F8' || event.repeat) return;
+    if (
+      event.code !== 'F8' ||
+      event.repeat ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey
+    ) {
+      return;
+    }
 
     const activeElement = document.activeElement;
     if (
