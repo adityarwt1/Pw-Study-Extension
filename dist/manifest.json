@@ -77,6 +77,12 @@
         "default": "Ctrl+Shift+E"
       },
       "description": "Pause or resume page DOM timers"
+    },
+    "type-b": {
+      "suggested_key": {
+        "default": "F8"
+      },
+      "description": "Type the letter b in the focused field"
     }
   }
 }
