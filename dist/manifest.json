@@ -23,6 +23,15 @@
         "https://*/*",
         "http://*/*"
       ],
+      "js": ["type-b-shortcut.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
       "js": ["pause-dom-intervals.js"],
       "run_at": "document_start",
       "world": "MAIN"
@@ -77,12 +86,6 @@
         "default": "Ctrl+Shift+E"
       },
       "description": "Pause or resume page DOM timers"
-    },
-    "type-b": {
-      "suggested_key": {
-        "default": "F8"
-      },
-      "description": "Type the letter b in the focused field"
     }
   }
 }
