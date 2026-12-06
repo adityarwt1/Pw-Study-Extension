@@ -11,6 +11,7 @@ document.addEventListener(
       return;
     }
 
+    const character = event.shiftKey ? 'B' : 'b';
     const activeElement = document.activeElement;
     if (
       activeElement instanceof HTMLInputElement ||
@@ -30,16 +31,16 @@ document.addEventListener(
       event.preventDefault();
       valueSetter.call(
         activeElement,
-        `${activeElement.value.slice(0, start)}b${activeElement.value.slice(end)}`,
+        `${activeElement.value.slice(0, start)}${character}${activeElement.value.slice(end)}`,
       );
       if (activeElement.selectionStart !== null) {
-        activeElement.setSelectionRange(start + 1, start + 1);
+        activeElement.setSelectionRange(start + character.length, start + character.length);
       }
       activeElement.dispatchEvent(
         new InputEvent('input', {
           bubbles: true,
           inputType: 'insertText',
-          data: 'b',
+          data: character,
         }),
       );
       return;
@@ -47,7 +48,7 @@ document.addEventListener(
 
     if (activeElement instanceof HTMLElement && activeElement.isContentEditable) {
       event.preventDefault();
-      document.execCommand('insertText', false, 'b');
+      document.execCommand('insertText', false, character);
     }
   },
   true,
