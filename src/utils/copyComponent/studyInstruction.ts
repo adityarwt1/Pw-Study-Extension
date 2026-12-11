@@ -58,5 +58,6 @@ The replacement explanation must appear beside the corresponding equation, not i
 **Every mathematical transformation must answer two questions:**
 1. What changed?
 2. Why did it change?`),
-        solveQuestionIntructionWithoutTimeWaste:"solve this question equation level only"
+        solveQuestionIntructionWithoutTimeWaste:"solve this question equation level only",
+        questionConceptUseintheQuestoinPrompt:"can you please start giving me the one sessioon just before the solution what formula and concept are you using in this question, now solve the current question again"
 }
