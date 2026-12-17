@@ -58,6 +58,7 @@ const MainPlayGround = () => {
       <CopyComponent title="Math Instruction!" text={studyInstructions.mathInstruction} />
       <CopyComponent title="Solve Intruction" text={studyInstructions.solveQuestionIntructionWithoutTimeWaste} />
        <CopyComponent title="Concept Extration from the question" text={studyInstructions.questionConceptUseintheQuestoinPrompt} />
+        <CopyComponent title="Linnk with from the basics" text={studyInstructions.topicRecognitionAndCompleteStepWiseSolutionLinkWithTheory} />
       {/* <WebsiteOpener
         name="Lakshya 2026 Test"
         url="https://www.pw.live/study-v2/batches/65dc6fbabb55350018d555b7/batch-overview?isNewPpjFlow=true&pageName=ALL_TESTS#Tests_6"

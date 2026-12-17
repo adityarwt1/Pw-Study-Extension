@@ -411,4 +411,67 @@ The replacement explanation must appear beside the corresponding equation, not i
 
 **Every mathematical transformation must answer two questions:**
 1. What changed?
-2. Why did it change?`,solveQuestionIntructionWithoutTimeWaste:`solve this question equation level only`,questionConceptUseintheQuestoinPrompt:`can you please start giving me the one sessioon just before the solution what formula and concept are you using in this question, now solve the current question again`};(0,v.createRoot)(document.getElementById(`root`)).render((0,w.jsx)(_.StrictMode,{children:(0,w.jsx)(()=>{let e=(0,b.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,w.jsxs)(`div`,{className:`main-playground-grid`,children:[(0,w.jsx)(D,{}),(0,w.jsx)(T,{name:`Lakshya 2027`,id:`6779345c20fa0756e4a7fd08`}),(0,w.jsx)(T,{name:`Lakshya 2026`,id:`65dc6fbabb55350018d555b7`}),(0,w.jsx)(T,{name:`Arjuna 2026`,id:`676e4dee1ec923bc192f38c9`}),(0,w.jsx)(T,{name:`JEE One Shot Revision`,id:`64e4c8338149b2001892a969`}),(0,w.jsx)(O,{name:`PW Mentorship`,url:`https://www.pw.live/study-v2/mentorship/chat/6779345c20fa0756e4a7fd08`}),(0,w.jsx)(A,{}),(0,w.jsx)(ve,{}),(0,w.jsx)(te,{}),(0,w.jsx)(ge,{}),(0,w.jsx)(j,{}),(0,w.jsx)(F,{}),(0,w.jsx)(ye,{title:`v2 Question Image!`,text:be.v2ImageGenerationForTheQuestion}),(0,w.jsx)(ye,{title:`Math Instruction!`,text:xe.mathInstruction}),(0,w.jsx)(ye,{title:`Solve Intruction`,text:xe.solveQuestionIntructionWithoutTimeWaste}),(0,w.jsx)(ye,{title:`Concept Extration from the question`,text:xe.questionConceptUseintheQuestoinPrompt})]}),e[0]=t):t=e[0],t},{})}));
+2. Why did it change?`,solveQuestionIntructionWithoutTimeWaste:`solve this question equation level only`,questionConceptUseintheQuestoinPrompt:`can you please start giving me the one sessioon just before the solution what formula and concept are you using in this question, now solve the current question again`,topicRecognitionAndCompleteStepWiseSolutionLinkWithTheory:`Main JEE Main ki preparation kar raha hoon. Main tumhe Physics, Chemistry aur Mathematics ke questions ke screenshots bhejunga.
+
+Tumhara kaam hai har question ko bilkul beginner level se samjhana, jaise mujhe us topic ka kuch bhi knowledge nahi hai.
+
+Har question ka answer neeche diye gaye EXACT FORMAT mein dena:
+
+**1. Chapter aur Topic Name**
+- Class (11th/12th)
+- Chapter ka exact name
+- Main topic
+- Subtopic
+- JEE Main mein iski importance
+
+**2. Basic Theory**
+- Sabse pehle topic ki theory zero level se samjhao.
+- Har difficult term ka simple Hinglish mein meaning batao.
+- Zaroori definitions, concepts, rules aur formulas samjhao.
+- Koi bhi important concept skip mat karna.
+- Aise samjhao ki mujhe NCERT ka concept bhi clear ho jaaye.
+
+**3. Question ko Samjho**
+- Screenshot mein diye gaye question ko simple Hinglish mein explain karo.
+- Question mein kya diya hai aur kya find karna hai, batao.
+- Question kis concept par based hai, batao.
+
+**4. Step-by-Step Solution**
+- Har mathematical step clearly solve karo.
+- Koi calculation skip mat karna.
+- Har step ke peeche ka reason bhi samjhao.
+- Agar MCQ hai toh saare options ka analysis karo.
+- Correct option clearly batao.
+
+**5. Important Formulas**
+- Is question se related saare important formulas likho.
+- Har formula ka meaning aur use batao.
+- Units bhi mention karo, jahan applicable ho.
+
+**6. JEE Main Tricks**
+- Short tricks aur shortcuts batao.
+- Similar questions solve karne ki techniques batao.
+- Common mistakes aur traps explain karo.
+- Exam mein question identify kaise karna hai, ye bhi batao.
+
+**7. Related Concepts**
+- Isi topic se JEE Main mein poochhe ja sakne wale related concepts batao.
+- Important exceptions aur special cases samjhao.
+
+**8. Final Answer**
+- Correct answer ko clearly highlight karo.
+- Option number/letter aur final numerical value dono batao.
+
+IMPORTANT INSTRUCTIONS:
+1. Explanation Hinglish (Hindi + English) mein dena.
+2. Mujhe beginner samajhkar padhana.
+3. Mathematics mein koi bhi step skip nahi karna.
+4. Theory ko short mat karna; concept properly clear karna.
+5. Har question ka chapter aur topic sabse pehle batana.
+6. Agar question Chemistry ka hai toh reactions, mechanisms aur exceptions samjhana.
+7. Agar Physics ka hai toh concepts, derivations aur formulas samjhana.
+8. Agar Maths ka hai toh formulas aur complete calculations samjhana.
+9. Unnecessary advanced information mat dena, lekin JEE Main ke liye important information zaroor dena.
+10. Explanation aisi honi chahiye ki mujhe us topic ke similar questions khud solve karne aa jaayein.
+
+Ab main jo bhi screenshot bhejunga, uska isi format mein complete explanation dena. Mujhse baar-baar format confirm mat karna`};(0,v.createRoot)(document.getElementById(`root`)).render((0,w.jsx)(_.StrictMode,{children:(0,w.jsx)(()=>{let e=(0,b.c)(1),t;return e[0]===Symbol.for(`react.memo_cache_sentinel`)?(t=(0,w.jsxs)(`div`,{className:`main-playground-grid`,children:[(0,w.jsx)(D,{}),(0,w.jsx)(T,{name:`Lakshya 2027`,id:`6779345c20fa0756e4a7fd08`}),(0,w.jsx)(T,{name:`Lakshya 2026`,id:`65dc6fbabb55350018d555b7`}),(0,w.jsx)(T,{name:`Arjuna 2026`,id:`676e4dee1ec923bc192f38c9`}),(0,w.jsx)(T,{name:`JEE One Shot Revision`,id:`64e4c8338149b2001892a969`}),(0,w.jsx)(O,{name:`PW Mentorship`,url:`https://www.pw.live/study-v2/mentorship/chat/6779345c20fa0756e4a7fd08`}),(0,w.jsx)(A,{}),(0,w.jsx)(ve,{}),(0,w.jsx)(te,{}),(0,w.jsx)(ge,{}),(0,w.jsx)(j,{}),(0,w.jsx)(F,{}),(0,w.jsx)(ye,{title:`v2 Question Image!`,text:be.v2ImageGenerationForTheQuestion}),(0,w.jsx)(ye,{title:`Math Instruction!`,text:xe.mathInstruction}),(0,w.jsx)(ye,{title:`Solve Intruction`,text:xe.solveQuestionIntructionWithoutTimeWaste}),(0,w.jsx)(ye,{title:`Concept Extration from the question`,text:xe.questionConceptUseintheQuestoinPrompt}),(0,w.jsx)(ye,{title:`Linnk with from the basics`,text:xe.topicRecognitionAndCompleteStepWiseSolutionLinkWithTheory})]}),e[0]=t):t=e[0],t},{})}));
